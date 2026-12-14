@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spill the Chai</title>
+<meta name="description" content="Spill the Chai: a roaming Indian-fusion coffee cart. Madras Kappi, cutting chai and chakna at farmers markets and office events.">
+<meta name="claude:search" content="A one-page website for a roaming Indian-fusion coffee cart called Spill the Chai. Crimson vintage lettering on aged paper with Indian miniature-style ornaments, an animated hand with mehendi pouring chai from an aluminium kettle into a glass, a filterable menu of kappi, chai and snacks with allergen symbols that expand for ingredients and swaps, today's location with a maps link, the week's stops, an about section and Instagram contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Yatra+One&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="vine l" aria-hidden="true"></div><div class="vine r" aria-hidden="true"></div>
+<header class="nav">
+  <a href="#top" class="brand" data-c="name">Spill the Chai</a>
+  <nav><a href="#menu">Menu</a><a href="#find">Find us</a><a href="#about">About</a><a data-c="ig-link" href="#">Insta</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="frame"><img class="hero-img" data-c="hero-img" src="photos/hero.webp" width="720" height="900" alt="A hand with mehendi and a gold bangle holding a glass of cutting chai"></div>
+    <div class="hero-text">
+      <span class="sticker pink" aria-hidden="true">gupshup zone</span>
+      <h1 data-c="name">Spill the Chai</h1>
+      <p class="hi" lang="hi" data-c="name-hi">स्पिल द चाय</p>
+      <p class="tag" data-c="tagline"></p>
+      <div class="cta"><a class="btn" href="#menu">See the menu</a><a class="btn o" href="#find">Where are we today?</a></div>
+    </div>
+  </section>
+
+  <section id="menu" class="kt">
+    <span class="sticker mustard m" aria-hidden="true">chakna o&#39;clock</span>
+    <h2>Menu</h2>
+    <div class="chips" role="group" aria-label="Filter the menu">
+      <button aria-pressed="true" data-f="all">All</button>
+      <button aria-pressed="false" data-f="drinks">Drinks</button>
+      <button aria-pressed="false" data-f="chakna">Chakna</button>
+    </div>
+    <div class="mcols">
+      <div class="mgroup paper" data-g="drinks"><h3>Kappi and chai</h3><div class="list" id="drinks"></div></div>
+      <div class="mgroup paper" data-g="chakna"><h3>Chakna</h3><div class="list" id="chakna"></div></div>
+    </div>
+    <p class="empty" id="empty" hidden>Nothing matches that filter yet.</p>
+    <div class="key" id="key"></div>
+    <p class="small">Please tell us about allergies when you order. Recipes can change.</p>
+  </section>
+
+  <section id="find" class="kt">
+    <h2>Find us</h2>
+    <div class="where">
+      <div class="card today">
+        <span class="sticker pink f" aria-hidden="true">extra cutting?</span>
+        <p class="label">Today</p>
+        <p class="place" data-c="today-place"></p>
+        <p data-c="today-when"></p>
+        <a class="btn" data-c="maps" href="#">Open in maps</a>
+        <p class="small" data-c="updated"></p>
+      </div>
+      <div class="card">
+        <p class="label">This week</p>
+        <ul class="week" id="week"></ul>
+        <p class="book">Book us for your office: <a data-c="ig-link" href="#">DM us on Instagram</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="kt">
+    <h2>About</h2>
+    <div class="about">
+      <div class="about-text" id="about-text"></div>
+      <div class="gal" aria-label="Photos coming soon">
+        <div></div><div></div><div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="brand" data-c="name">Spill the Chai</p>
+  <p>Say hi on Instagram: <a data-c="ig-link" data-c2="ig-handle" href="#"></a></p>
+  <p class="small">Catering and office events: send us a DM.</p>
+</footer>
+
+<div class="oops" id="oops" hidden>Some website content couldn't load. Check <b>content.js</b> for a missing quote mark or comma.</div>
+
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
