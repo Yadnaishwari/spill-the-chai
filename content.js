@@ -96,9 +96,13 @@ window.CONTENT = {
     },
   ],
 
+  /* ---------- Owner (shown in About and the footer) ---------- */
+  owner: "Bhavi",
+  ownerTitle: "Owner & chief chai-wali",   // delete the words to hide this line
+
   /* ---------- About ---------- */
   about: [
-    "Spill the Chai started with a kettle and a simple idea: the best conversations happen over a hot cup and something to munch on.",
+    "Spill the Chai is Bhavi's roaming chai cart, and it started with a kettle and a simple idea: the best conversations happen over a hot cup and something to munch on.",
     "Every drink starts with South Indian filter coffee or slow-brewed chai, with a little Western twist. Every snack is baked to share. Find us at farmers markets around Chicago, or book us for your next office get-together.",
   ],
 

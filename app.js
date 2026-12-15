@@ -124,5 +124,11 @@
   try {
     var ab = Array.isArray(C.about) ? C.about : [C.about];
     document.getElementById('about-text').innerHTML = ab.filter(Boolean).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('');
+    if (C.owner) {
+      document.getElementById('about-text').innerHTML += '<div class="sig"><span class="sig-name">' + esc(C.owner) + '</span>' +
+        (C.ownerTitle ? '<span class="sig-title">' + esc(C.ownerTitle) + '</span>' : '') + '</div>';
+      var fo = document.getElementById('foot-owner');
+      if (fo) { fo.textContent = 'Owned and run by ' + C.owner; fo.hidden = false; }
+    }
   } catch (e) { warn(); }
 })();
