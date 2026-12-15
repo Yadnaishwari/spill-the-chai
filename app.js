@@ -33,6 +33,7 @@
     document.title = C.name || 'Spill the Chai';
     setAll('name-hi', C.nameHindi || '');
     if (C.heroImage) document.querySelectorAll('[data-c="hero-img"]').forEach(function (i) { i.src = String(C.heroImage); });
+    setAll('serves', C.serves || '');
     setAll('tagline', C.tagline || '');
   } catch (e) { warn(); }
 

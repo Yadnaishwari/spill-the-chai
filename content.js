@@ -18,6 +18,7 @@ window.CONTENT = {
   /* ---------- Name and tagline ---------- */
   name: "Spill the Chai",
   nameHindi: "स्पिल द चाय",          // small line under the name; delete the words to hide it
+  serves: "Filter kappi · Cutting chai · Chakna",   // what we serve, shown under the name
   tagline: "Let us handle the chai & chakna, you focus on the gupshup",
 
   /* ---------- Main picture at the top ----------

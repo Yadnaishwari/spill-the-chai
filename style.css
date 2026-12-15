@@ -157,3 +157,7 @@ h2::after{flex-basis:auto}
 .sig{margin-top:6px;padding-top:12px;border-top:1px dashed rgba(155,27,48,.35);display:flex;flex-direction:column;gap:2px}
 .sig-name{font-family:'Rye',serif;font-size:28px;color:var(--crimson,#9b1b30);line-height:1.1}
 .sig-title{font-family:'Inter',sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;opacity:.8}
+
+/* what we serve, under the name */
+.serves{font-family:Inter,system-ui,sans-serif;font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#9b1b30;margin-top:10px}
+.serves:empty{display:none}
